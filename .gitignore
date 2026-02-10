@@ -1,0 +1,9 @@
+/vendor/
+/composer.lock
+/.idea/
+/.vscode/
+/.phpunit.cache/
+/phpunit.xml
+/phpstan.neon
+*.cache
+.DS_Store
